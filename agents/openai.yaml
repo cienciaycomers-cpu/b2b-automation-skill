@@ -1,0 +1,8 @@
+interface:
+  display_name: "Automatizaciones B2B"
+  short_description: "Diseña automatizaciones B2B vendibles y ejecutables"
+  brand_color: "#0F766E"
+  default_prompt: "Usá $automatizaciones-b2b para diseñar un servicio B2B con IA, separar demo de cliente cerrado y preparar su arquitectura n8n."
+policy:
+  allow_implicit_invocation: true
+
